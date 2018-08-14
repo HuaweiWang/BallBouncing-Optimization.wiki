@@ -2,7 +2,7 @@ Here is 20 seconds optimization with MA57 solver. Optimization was able to find 
 
 ![MA57 Results](https://github.com/HuaweiWang/Dropping-Ball-Optimization/blob/master/pics/MA57Results.PNG)
 
-Video of ball bouncing movement and external force is shown in this video.
+Video of ball bouncing movement and external force is shown in this [https://youtu.be/nFK5UY6CmcU](video).
 
 Time cost of different solvers in solving different bouncing trajectory length is shown below. Below 100 seconds optimization trajectory, time consuming is gradually increasing in Ipopt linear solver. Above 100 seconds optimization trajectory, time consuming increased rapidly. 
 
