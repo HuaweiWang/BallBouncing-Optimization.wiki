@@ -9,5 +9,7 @@ The Walking simulation and Ball bouncing simulation are shown in these videos
 [Ball Bouncing Simulation](https://youtu.be/vOLTp6s2uAY) 
 
 They are share the same landing dynamics.
-![Contact Property](Dropping-Ball-Optimization/pics/Contact Property.png)
+
+[[pics/Contact_Property.png]]
+
 The motion dynamics of 1 dimensional ball is a simple second order system, but will strong nonlinear contact model. External force was applied on the ball to control moving trajectory.  
